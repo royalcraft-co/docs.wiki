@@ -42,7 +42,80 @@ Most messages of this plugin have been stored inside the messages.yml. Click her
 RoyalEvents uses these dependencies to listen to several events and check for player updates. Eg. in the Maze Event WorldGuard is used to check if a player is inside a region starting with “finish-”.
 
 # 4. Setting up Events
-## Coming soon.
+
+**Setting up events is different for every event type,  here are the commands required for the setup of each event.**
+
+_**Note:**_ Setting events up requires you to have * perm or OP on the server, permissions exists but have been disabled for security reasons.
+
+_**Note:**_ Most commands and command arguments are cAsE sEnSiTiVe.
+
+_**Note:**_ When setting up events on a new server make sure to run the set spawn command `/eventsconfig setMainSpawn`, this will be used to teleport players when events end. If this spawn point is not set, the plugin will not work.
+
+_**Note:**_ Some events require additional WorldGuard region setup, Discord -> Gusuu#0001 is the place to be.
+
+### Sumo
+* `/eventsconfig sumo list` - Show all commands required for setup.
+* `/eventsconfig nodebuff setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig sumo delete <arena>` - Delete an arena.
+* `/eventsconfig sumo setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig sumo setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig sumo setSpectate <arena>` - Set spectate arena.
+* `/eventsconfig sumo setMinY <Y-level> <arena>` - Set the Y-level at which a player should be marked "eliminated".
+
+### Brackets
+* `/eventsconfig brackets list` - Show all commands required for setup.
+* `/eventsconfig nodebuff setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig brackets delete <arena>` - Delete an arena.
+* `/eventsconfig brackets setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig brackets setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig brackets setSpectate <arena>` - Set spectate arena.
+
+### Nodebuff
+* `/eventsconfig node list` - Show all commands required for setup.
+* `/eventsconfig node setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig node delete <arena>` - Delete an arena.
+* `/eventsconfig node setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig node setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig node setSpectate <arena>` - Set spectate arena.
+
+### Race of Death (RoD)
+* `/eventsconfig rod list` - Show all commands required for setup.
+* `/eventsconfig rod setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig rod delete <arena>` - Delete an arena.
+* `/eventsconfig rod setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig rod setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig rod setSpectate <arena>` - Set spectate arena.
+
+### Last Man Standing (LMS)
+* `/eventsconfig lms list` - Show all commands required for setup.
+* `/eventsconfig lms setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig lms delete <arena>` - Delete an arena.
+* `/eventsconfig lms setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig lms setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig lms setSpectate <arena>` - Set spectate arena.
+
+### Maze
+* `/eventsconfig maze list` - Show all commands required for setup.
+* `/eventsconfig maze setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig maze delete <arena>` - Delete an arena.
+* `/eventsconfig maze setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig maze setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig maze setPlayer3 <arena>` - Set player 3's spawnpoint.
+* `/eventsconfig maze setPlayer4 <arena>` - Set player 4's spawnpoint.
+* `/eventsconfig maze setPlayer5 <arena>` - Set player 5's spawnpoint.
+* `/eventsconfig maze setPlayer6 <arena>` - Set player 6's spawnpoint.
+* `/eventsconfig maze setSpectate <arena>` - Set spectate arena.
+
+### Spleef
+* `/eventsconfig spleef list` - Show all commands required for setup.
+* `/eventsconfig spleef setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig spleef delete <arena>` - Delete an arena.
+* `/eventsconfig spleef setPlayer1 <arena>` - Set player 1's spawnpoint.
+* `/eventsconfig spleef setPlayer2 <arena>` - Set player 2's spawnpoint.
+* `/eventsconfig spleef  setMinY <Y-level> <arena>` - Set the Y-level at which a player should be marked "eliminated".
+* `/eventsconfig spleef setSpectate <arena>` - Set spectate arena.
+* `/eventsconfig spleef setBlock1 <arena>` - Set block 1's spawnpoint.
+* `/eventsconfig spleef setBlock2 <arena>` - Set block 2's spawnpoint.
 
 # 5. Understanding Errors
 ## Coming soon, for now, report all errors to Gusuu. (Gusuu#0001)
