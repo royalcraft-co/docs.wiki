@@ -55,7 +55,7 @@ _**Note:**_ Some events require additional WorldGuard region setup, Discord -> G
 
 ### Sumo
 * `/eventsconfig sumo list` - Show all commands required for setup.
-* `/eventsconfig nodebuff setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig sumo setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
 * `/eventsconfig sumo delete <arena>` - Delete an arena.
 * `/eventsconfig sumo setPlayer1 <arena>` - Set player 1's spawnpoint.
 * `/eventsconfig sumo setPlayer2 <arena>` - Set player 2's spawnpoint.
@@ -64,7 +64,7 @@ _**Note:**_ Some events require additional WorldGuard region setup, Discord -> G
 
 ### Brackets
 * `/eventsconfig brackets list` - Show all commands required for setup.
-* `/eventsconfig nodebuff setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
+* `/eventsconfig brackets setWinnerCommand <cmd>` - Setup the winner command for events. (limited placeholders supported)
 * `/eventsconfig brackets delete <arena>` - Delete an arena.
 * `/eventsconfig brackets setPlayer1 <arena>` - Set player 1's spawnpoint.
 * `/eventsconfig brackets setPlayer2 <arena>` - Set player 2's spawnpoint.
